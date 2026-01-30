@@ -2,6 +2,10 @@
 # Near Miss Analytics Dashboard
 
 A premium, interactive dashboard for visualizing Near Miss incident data, built with **React**, **Vite**, and **Recharts**.
+<img width="1920" height="893" alt="Screenshot 2026-01-30 211107" src="https://github.com/user-attachments/assets/19789fdd-6139-4b54-a01d-5d70674b3612" />
+<img width="1751" height="568" alt="Screenshot 2026-01-30 211122" src="https://github.com/user-attachments/assets/47e54685-e8c7-45e0-9714-6904ebb4b916" />
+<img width="1812" height="625" alt="Screenshot 2026-01-30 211134" src="https://github.com/user-attachments/assets/e04ef0c7-5ca9-4966-8e5d-62ba10772b99" />
+<img width="1793" height="696" alt="Screenshot 2026-01-30 211140" src="https://github.com/user-attachments/assets/ca7b61e7-4f22-48a3-b48a-4df9d9f7d188" />
 
 ## Features
 - **Data Visualization**: Interactive charts for Trends, Categories, and Severity distribution.
@@ -44,3 +48,5 @@ A premium, interactive dashboard for visualizing Near Miss incident data, built 
 - Recharts (Visualization)
 - Lucide React (Icons)
 - CSS Variables (Theming)
+
+- 
